@@ -1,0 +1,79 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'JetBrains Mono', 'Fira Code', monospace; background: linear-gradient(135deg, #1a0a0a 0%, #2d0000 40%, #0a0a1a 100%); min-height: 100vh; color: #fff; }
+.center { display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
+.home { text-align: center; max-width: 700px; }
+.home-label { font-size: 14px; letter-spacing: 6px; color: #cc0000; text-transform: uppercase; margin-bottom: 12px; font-weight: 700; }
+.home h1 { font-size: 42px; margin: 0 0 8px; font-weight: 800; letter-spacing: -1px; }
+.home .sub { color: #888; font-size: 14px; margin: 0 0 36px; }
+.btn-grid { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.mode-btn { color: #fff; border: none; padding: 18px 28px; border-radius: 8px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; letter-spacing: 1px; min-width: 160px; transition: all 0.2s; }
+.mode-btn:hover { opacity: 0.85; transform: translateY(-2px); }
+.mode-btn .detail { font-size: 11px; font-weight: 400; margin-top: 4px; opacity: 0.8; }
+.topics { margin-top: 44px; padding: 16px 24px; background: rgba(204,0,0,0.08); border-radius: 8px; border: 1px solid rgba(204,0,0,0.2); text-align: left; }
+.topics-title { color: #cc0000; font-size: 11px; font-weight: 700; letter-spacing: 2px; margin-bottom: 8px; }
+.topics-list { color: #999; font-size: 12px; line-height: 1.8; }
+.quiz-page { padding: 24px 20px; min-height: 100vh; }
+.quiz-inner { max-width: 720px; margin: 0 auto; }
+.quiz-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.back-btn { background: none; border: none; color: #666; cursor: pointer; font-size: 13px; font-family: inherit; }
+.mode-tag { font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+.score-tag { color: #888; font-size: 13px; }
+.progress-bar { height: 3px; background: #222; border-radius: 2px; margin-bottom: 32px; overflow: hidden; }
+.progress-fill { height: 100%; border-radius: 2px; transition: width 0.3s; }
+.q-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.q-num { color: #666; font-size: 12px; letter-spacing: 1px; }
+.q-source { color: #555; font-size: 11px; background: rgba(255,255,255,0.05); padding: 3px 10px; border-radius: 4px; }
+.multi-hint { font-size: 11px; margin-bottom: 6px; font-style: italic; }
+.q-text { color: #eee; font-size: 15px; line-height: 1.7; margin-bottom: 28px; white-space: pre-wrap; background: rgba(255,255,255,0.03); padding: 20px 24px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); }
+.options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+.opt-btn { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); color: #ccc; padding: 14px 20px; border-radius: 8px; font-size: 14px; cursor: pointer; font-family: inherit; text-align: left; transition: all 0.15s; line-height: 1.5; display: flex; align-items: flex-start; gap: 12px; }
+.opt-btn .lbl { font-weight: 700; opacity: 0.5; flex-shrink: 0; }
+.opt-btn.selected { background: rgba(204,100,0,0.15); color: #fff; }
+.opt-btn.correct { background: rgba(0,204,102,0.12); border-color: #00cc66; color: #00cc66; }
+.opt-btn.wrong { background: rgba(204,0,0,0.12); border-color: #cc0000; color: #cc0000; }
+.explanation { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 16px 20px; margin-bottom: 24px; color: #aaa; font-size: 13px; line-height: 1.7; }
+.explanation .tag { color: #cc0000; font-weight: 700; margin-right: 8px; }
+.correct-box { background: rgba(0,204,102,0.06); border: 1px solid rgba(0,204,102,0.2); border-radius: 8px; padding: 16px 20px; margin-bottom: 24px; color: #aaa; font-size: 13px; line-height: 1.7; }
+.correct-box .tag { color: #00cc66; font-weight: 700; margin-right: 8px; }
+.action-row { display: flex; justify-content: flex-end; }
+.action-btn { border: none; padding: 12px 32px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; color: #fff; }
+.action-btn.disabled { background: #333; color: #666; cursor: default; }
+.sa-label { color: #666; font-size: 11px; margin-bottom: 8px; letter-spacing: 1px; }
+.sa-area { width: 100%; min-height: 120px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: #ddd; padding: 14px 18px; font-size: 14px; font-family: inherit; line-height: 1.6; resize: vertical; outline: none; }
+.model-answer { background: rgba(0,204,102,0.06); border: 1px solid rgba(0,204,102,0.2); border-radius: 8px; padding: 20px 24px; margin-bottom: 24px; white-space: pre-wrap; }
+.model-answer .tag { color: #00cc66; font-size: 11px; font-weight: 700; letter-spacing: 2px; margin-bottom: 12px; }
+.model-answer .body { color: #ccc; font-size: 14px; line-height: 1.7; }
+.finish-page { text-align: center; max-width: 480px; }
+.finish-emoji { font-size: 64px; margin-bottom: 16px; }
+.finish-page h2 { font-size: 28px; margin: 0 0 12px; }
+.finish-score { font-size: 48px; font-weight: 800; margin: 16px 0; }
+.finish-btns { display: flex; gap: 12px; justify-content: center; margin-top: 32px; flex-wrap: wrap; }
+.outline-btn { background: transparent; color: #fff; border: 2px solid #555; padding: 14px 28px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; }
+
+/* Question Navigator */
+.q-nav { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 20px; padding: 12px 14px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; }
+.q-nav-btn { width: 32px; height: 32px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.04); color: #666; font-size: 11px; font-weight: 700; cursor: pointer; font-family: inherit; transition: all 0.15s; display: flex; align-items: center; justify-content: center; position: relative; }
+.q-nav-btn:hover { background: rgba(255,255,255,0.1); color: #fff; }
+.q-nav-btn.active { color: #fff; transform: scale(1.1); z-index: 1; }
+.q-nav-btn.answered-correct { background: rgba(0,204,102,0.2); border-color: rgba(0,204,102,0.4); color: #00cc66; }
+.q-nav-btn.answered-wrong { background: rgba(204,0,0,0.2); border-color: rgba(204,0,0,0.4); color: #cc0000; }
+.q-nav-btn.answered-sa { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); color: #aaa; }
+.q-nav-btn.redo-marked::after { content: ""; position: absolute; top: 2px; right: 2px; width: 6px; height: 6px; border-radius: 50%; background: #ff6b00; }
+
+/* Mark as Redo */
+.redo-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.redo-btn { background: none; border: 1px solid rgba(255,107,0,0.3); color: #888; padding: 6px 14px; border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer; font-family: inherit; transition: all 0.2s; display: flex; align-items: center; gap: 6px; }
+.redo-btn:hover { border-color: #ff6b00; color: #ff6b00; }
+.redo-btn.marked { background: rgba(255,107,0,0.15); border-color: #ff6b00; color: #ff6b00; }
+.redo-count { color: #ff6b00; font-size: 11px; font-weight: 700; }
+
+/* Redo Modal */
+.redo-modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: flex; align-items: center; justify-content: center; z-index: 100; backdrop-filter: blur(4px); }
+.redo-modal { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border: 1px solid rgba(255,107,0,0.3); border-radius: 12px; padding: 32px; max-width: 480px; width: 90%; text-align: center; }
+.redo-modal h3 { color: #ff6b00; font-size: 18px; margin-bottom: 8px; }
+.redo-modal p { color: #999; font-size: 13px; margin-bottom: 24px; line-height: 1.6; }
+.redo-modal-btns { display: flex; gap: 12px; justify-content: center; }
+.redo-modal-btn { padding: 12px 24px; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; border: none; color: #fff; transition: all 0.2s; }
+.redo-modal-btn:hover { opacity: 0.85; }
+.redo-modal-btn.primary { background: #ff6b00; }
+.redo-modal-btn.secondary { background: transparent; border: 1px solid #555; }
